@@ -1,0 +1,6 @@
+--- MY OPEN SOURCE MANIFESTO ---
+Created on: 31 March 2026
+
+I believe in the power of Firefox because it represents Independence.
+In the spirit of open source, I commit to building An open source video streaming platform.
+and sharing it with the world freely.
